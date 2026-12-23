@@ -1,80 +1,39 @@
+<img src="assets/ankara.svg" width="100%" alt="Layered relief model of the hills around Atakule in Ankara, with the tower standing in its real place">
 
-<!-- Header Görseli - README klasöründe barındırmanı öneririm -->
-<p align="center">
-  <img width="4950" height="1238" alt="Image" src="https://github.com/user-attachments/assets/c81df5f1-0ac6-44bd-9a35-66a794911572" />
-</p>
+<sub>The real terrain around Atakule, Ankara, cut into layers from Copernicus elevation data.</sub>
 
-<h1 align="center">Hi 👋, I'm Oğuzhan Yavaş</h1>
-<h3 align="center">React Native & Full-Stack Developer | AI-Driven Product Builder ⚡</h3>
+I'm Oğuzhan, a software developer in Ankara. At [Globetech](https://globetech.com.tr) I build web and mobile interfaces for products that live on maps. The rest of my time goes to HanStoria, my independent studio, where I'm making a nutrition app and a puzzle game.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/oguzhanyavass/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/oguzhanyavass" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white" />
-  </a>
-  <a href="mailto:oguzhanyavas06@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/oguzhanyavass/) &nbsp;·&nbsp; [Email](mailto:oguzhanyavas06@gmail.com)
 
----
+<br>
 
-### 🚀 About Me
+### At Globetech
 
-- 🎓 🎓 Graduated with a **B.Sc. in Information Systems Engineering** from Sakarya University (Class of 2025) 
-- 📱 Passionate about **React Native** and cross-platform mobile app development  
-- 🧠 Interested in the intersection of **Mobile Development** and **AI**  
-- 🧪 Experienced with: `React Native`, `TypeScript`, `Firebase`, `Kotlin`, `PostgreSQL`, `AI APIs`  
-- 🛠️ Building production-level apps for both **startups** and **research projects**
+**[GlobEOS](https://globetech.com.tr/globeos.html)**<br>
+An Earth observation platform that brings satellite data and its analysis into one place. I work on the front end.
 
----
+**Volunteer – IOBM** &nbsp;[App Store](https://apps.apple.com/tr/app/volunteer-iobm/id6778041340) &nbsp;·&nbsp; [Google Play](https://play.google.com/store/apps/details?id=tr.com.globetech.gonullu)<br>
+People who want to help prevent forest fires use it to apply, train and follow active fires. I develop the mobile app and prepare its releases.
 
-### 📱 Highlight Projects
+### At HanStoria
 
-| Project | Tech Stack | Description |
-|--------|------------|-------------|
-| **StoriaFlow** (TÜBİTAK 2209) | React Native, Gemini API, Firebase | AI-powered personal development app with video, voice & text input |
-| **Smart Beauty** | Kotlin, Jetpack Compose, Firebase | Android app for AI-based real-time skin analysis |
-| **PulseERP** | Next.js, Supabase, PostgreSQL | Web-based ERP system with real-time CRUD & dynamic dashboard |
-| **Giddy (Uber Clone)** | React Native, Expo, Google Maps | Ride-sharing app with Stripe payments and real-time location tracking |
+**[Dietoria](https://dietoria.app)**, coming soon<br>
+Logs a meal from a photo, your voice, a barcode or a search. AI recognises the food, and the numbers come from verified nutrition databases. I design and build all of it.
 
----
+**PuffPuffNut**, in development<br>
+A 3D puzzle game made in Unity. A postman squirrel swings his tail, and the wind rolls every nut toward its basket.
 
-### 🧰 Tech Stack
+### Earlier
 
-**Languages:**  
-`JavaScript` `TypeScript` `Kotlin` `C#` `SQL`
+I graduated in Information Systems Engineering from Sakarya University in 2025. Along the way I built StoriaFlow, a personal development app in the TÜBİTAK 2209 student research programme, and learned in the open with projects like [Pulse ERP](https://github.com/oguzhanyavass/pulse-ERP-nextjs-project) and [Giddy](https://github.com/oguzhanyavass/Giddy).
 
-**Mobile & Frontend:**  
-`React Native` `Expo` `Next.js` `Tailwind CSS` `Styled Components` `Shadcn/UI`
+### What I work with
 
-**Backend & DB:**  
-`Firebase` `Supabase` `ASP.NET MVC` `PostgreSQL` `NeonDB`
+Angular, TypeScript and the ArcGIS Maps SDK for maps. Ionic, Capacitor, React Native and Expo for phones. React and Next.js for the web, Node.js and PostgreSQL behind it, Unity and C# for the game.
 
-**AI & Data:**  
-`TensorFlow` `OpenAI Whisper` `Google Gemini` `NumPy` `Matplotlib`
+AI coding agents are part of my day. Architecture, review and the final look stay with me.
 
-**Tools & Others:**  
-`Git` `GitHub` `Figma` `Canva` `Jest` `Vercel` `Agile`
+<br>
 
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=oguzhanyavass&show_icons=true&theme=react" alt="stats" />
-  <br />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=oguzhanyavass&theme=react" alt="streak" />
-  <br />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oguzhanyavass&layout=compact&theme=react" alt="top languages" />
-</p>
-
----
-
-### 🤘 Let's Connect
-
-> Feel free to reach out for collaborations, tech talks, or just to say hi!  
-> ⚡ _"Build fast. Fail fast. Learn fast."_ ⚡
-
+<img src="assets/desk.svg" width="100%" alt="My desk at night: contour lines on the left screen, Ankara and Atakule on the main one, and a masked friend wearing the headphones">
