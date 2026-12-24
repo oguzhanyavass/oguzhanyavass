@@ -21,7 +21,7 @@ People who want to help prevent forest fires use it to apply, train and follow a
 **[Dietoria](https://dietoria.app)**, coming soon<br>
 Logs a meal from a photo, your voice, a barcode or a search. AI recognises the food, and the numbers come from verified nutrition databases. I design and build all of it.
 
-**PuffPuffNut**, in development<br>
+**Whoosh & Roll**, in development<br>
 A 3D puzzle game made in Unity. A postman squirrel swings his tail, and the wind rolls every nut toward its basket.
 
 ### Earlier
